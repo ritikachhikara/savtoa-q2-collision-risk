@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+canvas {
+    border: 1px solid black;
+    background-color: #f0f8ff;
+}
+
+.panel {
+    margin-left: 15px;
+    width: 260px;
+}
+
+.safe { color: green; }
+.warning { color: orange; }
+.danger { color: red; }
+
+button {
+    width: 100%;
+    margin-top: 10px;
+}
